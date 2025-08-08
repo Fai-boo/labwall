@@ -1,0 +1,31 @@
+.violet{
+    color: blueviolet;
+}
+.red{
+    color: red;
+}
+.blue{
+    color: aqua;
+}
+.green{
+    color:greenyellow;
+}
+.orange{
+    color: orange;
+}
+.violet{
+    color: blueviolet;
+}
+.background{
+    background-color: black;
+    width: 30%;
+    height: 70%;
+    text-align: center;
+}
+.he{
+    border-color: red;
+    width: 100px;
+}
+.hi{
+    color: aliceblue;
+}
